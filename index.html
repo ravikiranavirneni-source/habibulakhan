@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Java Lab Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- =========================================
+         3D BACKGROUND
+    ========================================== -->
+    <div id="three-container"></div>
+    <!-- Animated glow layers -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <!-- =========================================
+         FLOATING CODE ELEMENTS
+    ========================================== -->
+    <div class="code-elements">
+        <span class="code code-1">public class</span>
+        <span class="code code-2">{ }</span>
+        <span class="code code-3">System.out.println();</span>
+        <span class="code code-4">&lt;JAVA /&gt;</span>
+        <span class="code code-5">static void main()</span>
+        <span class="code code-6">;</span>
+        <span class="code code-7">import java.util.*;</span>
+    </div>
+    <!-- =========================================
+         MAIN ENTRY SCREEN
+    ========================================== -->
+    <main class="entry-screen">
+        <!-- Top small label -->
+        <div class="top-label">
+            <span class="status-dot"></span>
+            JAVA ENVIRONMENT INITIALIZED
+        </div>
+        <!-- =====================================
+             CENTER 3D CARD
+        ====================================== -->
+        <section class="profile-wrapper">
+            <!-- 3D rotating rings -->
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <!-- Profile Card -->
+            <div class="profile-card" id="profileCard">
+                <div class="card-glow"></div>
+                <!-- Profile Image -->
+                <div class="profile-image-wrapper">
+                    <div class="image-ring ring-one"></div>
+                    <div class="image-ring ring-two"></div>
+                    <img
+                        src="photo.png"
+                        alt="Student Profile"
+                        class="profile-image"
+                    >
+                </div>
+                <!-- Java badge -->
+                <div class="java-badge">
+                    <span>☕</span>
+                    JAVA
+                </div>
+            </div>
+        </section>
+        <!-- =====================================
+             TEXT CONTENT
+        ====================================== -->
+        <section class="intro-content">
+            <p class="welcome-text">
+                WELCOME, DEVELOPER
+            </p>
+            <h1>
+                <span class="title-small">
+                    ADVANCED
+                </span>
+                <span class="title-main">
+                    JAVA LAB
+                </span>
+                <span class="title-outline">
+                    PORTFOLIO
+                </span>
+            </h1>
+            <div class="title-line"></div>
+            <!-- Student information -->
+            <div class="student-info">
+                <h2>
+                      HABIBULA KHAN               </h2>
+                <p>
+                    Roll No:
+                    <span>24EU08152</span>
+                </p>
+                <p>
+                    Advanced Java Programming Lab
+                </p>
+            </div>
+            <!-- Enter button -->
+            <button
+                class="enter-button"
+                id="enterButton"
+            >
+                <span class="button-text">
+                    ENTER JAVA LAB
+                </span>
+                <span class="button-icon">
+                </span>
+            </button>
+            <p class="hint">
+                Click to initialize laboratory
+            </p>
+        </section>
+        <!-- =====================================
+             CORNER INFORMATION
+        ====================================== -->
+        <div class="corner-info corner-left">
+
+            <span>JAVA</span>
+            <span>LAB_01</span>
+
+        </div>
+        <div class="corner-info corner-right">
+            <span>SYS.STATUS</span>
+            <span class="online">ONLINE</span>
+        </div>
+        <!-- =====================================
+             SCROLL INDICATOR
+        ====================================== -->
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </main>
+    <!-- =========================================
+         TRANSITION OVERLAY
+    ========================================== -->
+    <div
+        class="transition-screen"
+        id="transitionScreen"
+    >
+        <div class="transition-content">
+
+            <div class="loader-circle"></div>
+            <p>
+                INITIALIZING JAVA LAB...
+            </p>
+            <span>
+                Loading environment
+            </span>
+        </div>
+    </div>
+    <!-- =========================================
+         THREE.JS
+    ========================================== -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js">
+    </script>
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Java Lab Dashboard</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet"
+          href="dashboard.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     BACKGROUND
+===================================================== -->
+
+<div class="dashboard-bg">
+    <div class="grid-layer"></div>
+
+    <div class="glow glow-orange"></div>
+
+    <div class="glow glow-blue"></div>
+</div>
+
+
+<!-- =====================================================
+     TOP IDE BAR
+===================================================== -->
+
+<header class="ide-header">
+
+    <div class="window-controls">
+        <span class="control red"></span>
+        <span class="control yellow"></span>
+        <span class="control green"></span>
+    </div>
+
+
+    <div class="java-logo">
+        <span class="coffee-icon">☕</span>
+        <span>JAVA</span>
+    </div>
+
+
+    <div class="file-path">
+
+        <span class="path-folder">
+            AdvancedJavaLab
+        </span>
+
+        <span class="path-arrow">
+            /
+        </span>
+
+        <span class="path-file">
+            dashboard.java
+        </span>
+
+    </div>
+
+
+    <div class="header-status">
+
+        <span class="connection-dot"></span>
+
+        JAVA ENVIRONMENT READY
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     MAIN IDE LAYOUT
+===================================================== -->
+
+<div class="ide-layout">
+
+
+    <!-- =================================================
+         LEFT SIDEBAR
+    ================================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- Sidebar heading -->
+
+        <div class="sidebar-heading">
+
+            <div class="heading-left">
+
+                <span class="folder-icon">
+                    ▾
+                </span>
+
+                <span>
+                    JAVA LAB
+                </span>
+
+            </div>
+
+            <span class="more-icon">
+                ⋮
+            </span>
+
+        </div>
+
+
+
+        <!-- Student Profile -->
+
+        <div class="mini-profile">
+
+            <div class="mini-profile-image">
+
+                <img src="photo.png"
+                     alt="Student">
+
+            </div>
+
+
+            <div class="mini-profile-info">
+
+                <strong>
+                    HABIBULA KHAN
+                </strong>
+
+                <span>
+                    24EU08152
+                </span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Project Tree -->
+
+        <div class="project-tree">
+
+            <div class="tree-root">
+
+                <span class="tree-arrow">
+                    ▾
+                </span>
+
+                <span class="java-folder">
+                    📁
+                </span>
+
+                <span>
+                    LAB_SEMESTER
+                </span>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 WEEK LIST
+            ================================================== -->
+
+            <div class="week-list"
+                 id="weekList">
+
+
+                <!-- WEEK 01 -->
+
+                <button class="week-item active"
+                        data-week="1"
+                        data-pdf="pdfs/week1.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_01
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+
+
+                <!-- WEEK 02 -->
+
+                <button class="week-item"
+                        data-week="2"
+                        data-pdf="pdfs/week2.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_02
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+
+
+                <!-- WEEK 03 -->
+
+                <button class="week-item"
+                        data-week="3"
+                        data-pdf="pdfs/week3.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_03
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+
+
+                <!-- WEEK 04 -->
+
+                <button class="week-item"
+                        data-week="4"
+                        data-pdf="pdfs/week4.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_04
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+
+
+                <!-- WEEK 05 -->
+
+                <button class="week-item"
+                        data-week="5"
+                        data-pdf="pdfs/week5.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_05
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+
+
+                <!-- WEEK 06 -->
+
+                <button class="week-item"
+                        data-week="6"
+                        data-pdf="pdfs/week6.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_06
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+
+
+                <!-- WEEK 07 -->
+
+                <button class="week-item"
+                        data-week="7"
+                        data-pdf="pdfs/week7.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_07
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+
+
+                <!-- WEEK 08 -->
+
+                <button class="week-item"
+                        data-week="8"
+                        data-pdf="pdfs/week8.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_08
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+
+
+                <!-- WEEK 09 -->
+
+                <button class="week-item"
+                        data-week="9"
+                        data-pdf="pdfs/week9.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_09
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+
+
+                <!-- WEEK 10 -->
+
+                <button class="week-item"
+                        data-week="10"
+                        data-pdf="pdfs/week10.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_10
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+
+
+                <!-- WEEK 11 -->
+
+                <button class="week-item"
+                        data-week="11"
+                        data-pdf="pdfs/week11.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_11
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+
+
+                <!-- WEEK 12 -->
+
+                <button class="week-item"
+                        data-week="12"
+                        data-pdf="pdfs/week12.pdf">
+
+                    <span class="file-icon">
+                        ☕
+                    </span>
+
+                    <span class="week-name">
+                        Week_12
+                    </span>
+
+                    <span class="file-status">
+                        ✓
+                    </span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Sidebar bottom -->
+
+        <div class="sidebar-bottom">
+
+            <div class="environment">
+
+                <span class="env-dot"></span>
+
+                <span>
+                    Java 17
+                </span>
+
+            </div>
+
+
+            <div class="environment">
+
+                <span class="env-dot"></span>
+
+                <span>
+                    Laboratory Ready
+                </span>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =================================================
+         MAIN WORKSPACE
+    ================================================== -->
+
+    <main class="workspace">
+
+
+        <!-- =================================================
+             TAB BAR
+        ================================================== -->
+
+        <div class="tab-bar">
+
+            <div class="active-tab">
+
+                <span class="tab-java">
+                    ☕
+                </span>
+
+                <span id="tabFileName">
+                    week1.java
+                </span>
+
+                <span class="tab-close">
+                    ×
+                </span>
+
+            </div>
+
+
+            <div class="tab-spacer"></div>
+
+
+            <button class="fullscreen-button"
+                    id="fullscreenButton"
+                    title="Fullscreen">
+
+                ⛶
+
+            </button>
+
+
+            <button class="theme-button"
+                    id="themeButton"
+                    title="Toggle theme">
+
+                ◐
+
+            </button>
+
+        </div>
+
+
+
+        <!-- =================================================
+             CODE HEADER
+        ================================================== -->
+
+        <section class="code-header">
+
+            <div class="breadcrumb">
+
+                <span>
+                    LAB_SEMESTER
+                </span>
+
+                <span>
+                    /
+                </span>
+
+                <strong id="currentWeekName">
+                    Week_01
+                </strong>
+
+            </div>
+
+
+            <div class="run-status">
+
+                <span class="run-dot"></span>
+
+                READY
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             WEEK TITLE
+        ================================================== -->
+
+        <section class="experiment-header">
+
+            <div>
+
+                <div class="experiment-label">
+
+                    EXPERIMENT
+
+                    <span id="experimentNumber">
+                        01
+                    </span>
+
+                </div>
+
+
+                <h1 id="experimentTitle">
+                    Java Programming Lab
+                </h1>
+
+
+                <p id="experimentDescription">
+                    Advanced Java Programming Laboratory — Week 01
+                </p>
+
+            </div>
+
+
+            <div class="week-counter">
+
+                <span>
+                    WEEK
+                </span>
+
+                <strong id="weekNumber">
+                    01
+                </strong>
+
+                <small>
+                    / 12
+                </small>
+
+            </div>
+
+        </section>
+
+        <!-- =================================================
+             PDF VIEWER
+        ================================================== -->
+
+        <section class="viewer-container">
+
+
+            <!-- Viewer Header -->
+
+            <div class="viewer-header">
+
+                <div class="viewer-file">
+
+                    <span class="pdf-icon">
+                        PDF
+                    </span>
+
+                    <span id="viewerFileName">
+                        week1.pdf
+                    </span>
+
+                </div>
+
+
+                <div class="viewer-actions">
+
+                    <span id="viewerStatus">
+                        READY
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 PDF AREA
+            ================================================== -->
+
+            <div class="pdf-viewer">
+
+
+                <!-- Loading screen -->
+
+                <div class="pdf-loading"
+                     id="pdfLoading"
+                     style="display:none;">
+
+                    <div class="loading-spinner"></div>
+
+                    <span>
+                        Loading experiment...
+                    </span>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     IMPORTANT PDF PATH
+                ================================================== -->
+
+                <iframe
+                    id="pdfFrame"
+                    title="Java Lab PDF"
+                    src="pdfs/week1.pdf"
+                    loading="eager">
+                </iframe>
+
+
+
+                <!-- Error -->
+
+                <div class="pdf-error"
+                     id="pdfError">
+
+                    <div class="error-icon">
+                        ⚠
+                    </div>
+
+                    <h3>
+                        PDF not found
+                    </h3>
+
+                    <p>
+                        Please put the PDF inside the
+                        <b>pdfs</b> folder.
+                    </p>
+
+                    <button
+                        class="tool-button"
+                        onclick="window.location.href='pdfs/week1.pdf'">
+
+                        Open Week 01 PDF
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             STATUS BAR
+        ================================================== -->
+
+        <footer class="status-bar">
+
+            <div class="status-left">
+
+                <span>
+                    ☕ Java
+                </span>
+
+                <span>
+                    UTF-8
+                </span>
+
+                <span>
+                    LF
+                </span>
+
+            </div>
+
+
+            <div class="status-right">
+
+                <span>
+                    Advanced Java Lab
+                </span>
+
+                <span>
+
+                    Week
+
+                    <b id="statusWeek">
+                        01
+                    </b>
+
+                    / 12
+
+                </span>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+
+<!-- =====================================================
+     DASHBOARD JAVASCRIPT
+===================================================== -->
+
+<script src="dashboard.js"></script>
+
+
+<!-- =====================================================
+     EXTRA SAFETY FOR PDF VIEWER
+===================================================== -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const pdfFrame =
+        document.getElementById("pdfFrame");
+
+    const pdfLoading =
+        document.getElementById("pdfLoading");
+
+    const pdfError =
+        document.getElementById("pdfError");
+
+    const viewerStatus =
+        document.getElementById("viewerStatus");
+
+
+    /*
+     * Initial PDF
+     */
+
+    pdfFrame.src =
+        "pdfs/week1.pdf";
+
+
+    /*
+     * Hide loading when PDF loads
+     */
+
+    pdfFrame.addEventListener("load", function () {
+
+        if (pdfLoading) {
+            pdfLoading.style.display = "none";
+        }
+
+        if (pdfError) {
+            pdfError.classList.remove("show");
+        }
+
+        if (viewerStatus) {
+            viewerStatus.textContent = "READY";
+        }
+
+    });
+
+
+    /*
+     * If PDF cannot be loaded
+     */
+
+    pdfFrame.addEventListener("error", function () {
+
+        if (pdfLoading) {
+            pdfLoading.style.display = "none";
+        }
+
+        if (pdfError) {
+            pdfError.classList.add("show");
+        }
+
+        if (viewerStatus) {
+            viewerStatus.textContent = "ERROR";
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
